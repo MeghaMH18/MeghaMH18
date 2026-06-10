@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Megha M Hiremath 👋
 
-<!--
-**MeghaMH18/MeghaMH18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+🏫 Smt.kamala and sri venkappa.m agadi College of Engineering and technology, Laxmeshwar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 SGPA: 8.19
+
+## Skills
+- Java
+- HTML
+- CSS
+- Basic Python
+
+## Currently Learning
+- Data Structures
+- Git & GitHub
+- Machine Learning
+
+## Projects
+- Resume
