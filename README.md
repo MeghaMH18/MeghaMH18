@@ -7,8 +7,6 @@
 📊 SGPA: 8.19
 
 ## Skills
-- Java
-- HTML
 - CSS
 - Basic Python
 
