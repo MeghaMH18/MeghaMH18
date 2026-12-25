@@ -16,6 +16,6 @@
 - Machine Learning
 
 ## Projects
--Smart Fit – Academic Project
+Smart Fit – Academic Project
 
 A fitness-related project focused on helping users monitor their exercise posture and improve workout practices.
